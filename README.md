@@ -14,6 +14,7 @@ Die Musterlösungen stehen nach jeder Sitzung in Moodle.
 | 5 | [W5 Praktikum in Colab öffnen](https://colab.research.google.com/github/ZhuosHub/Data_Science_HRW_Praktikum/blob/main/W5/W5_Praktikum_Starter.ipynb) | – |
 | 6 | [W6 Praktikum in Colab öffnen](https://colab.research.google.com/github/ZhuosHub/Data_Science_HRW_Praktikum/blob/main/W6/W6_Praktikum_Starter.ipynb) | – |
 | 7 | [W7 Praktikum in Colab öffnen](https://colab.research.google.com/github/ZhuosHub/Data_Science_HRW_Praktikum/blob/main/W7/W7_Praktikum_Starter.ipynb) | – |
+| 8 | [W8 Praktikum in Colab öffnen](https://colab.research.google.com/github/ZhuosHub/Data_Science_HRW_Praktikum/blob/main/W8/W8_Praktikum_Spielplatz.ipynb) | – |
 
 1. Link anklicken: Das Notebook öffnet sich in Google Colab.
 2. Oben rechts mit Ihrem Google-Konto anmelden.
@@ -39,3 +40,7 @@ so wie eine `projekt.db` aus Woche 6. Gebaut aus den Olist-Dateien oben, gleiche
 `data/bcb/euro_real_2016_2018.json`: Euro-Kurs in Real je Bankarbeitstag, 01.09.2016–31.10.2018, Reihe 21619
 des Zeitreihensystems SGS der Banco Central do Brasil ([API](https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados?formato=json)), abgerufen am
 10.11.2026 – Sicherungskopie für Woche 6, falls die API nicht antwortet.
+
+Woche 8: Die Daten stehen im Notebook selbst. Titanic: 1 046 Passagiere mit Altersangabe aus `titanic3`
+(Vanderbilt University, Department of Biostatistics). Temperatur: Tagesmittel der Station Essen-Bredeney (01303)
+ab 2000, Quelle: Deutscher Wetterdienst (Open Data). Die Ziffern lädt scikit-learn selbst (`load_digits`).
